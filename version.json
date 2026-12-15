@@ -1,8 +1,8 @@
 {
-  "version": "1.0.20",
-  "notes": "Sửa lỗi một số cập nhật.",
+  "version": "1.0.27",
+  "notes": "Test sửa lỗi một số cập nhật.",
   "files": [
     "Vinh Email.exe",
-    "Backup/1.txt"
+    "Backup/Vidu.txt"
   ]
 }
