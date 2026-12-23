@@ -1,6 +1,6 @@
 {
-  "version": "1.0.30",
-  "notes": "Cập nhật phiên bản 1.0.30:\n- Thêm một số chức năng soạn thảo email giống MS Word.\n- Sửa một số lỗi nhỏ.\n\nUpdate version 1.0.30:\n- Added several MS Word-like email composing features.\n- Fixed minor bugs.",
+  "version": "1.0.32",
+  "notes": "Cập nhật phiên bản 1.0.32:\n- Thêm một số chức năng soạn thảo email giống MS Word.\n- Sửa một số lỗi nhỏ.\n\nUpdate version 1.0.32:\n- Added several MS Word-like email composing features.\n- Fixed minor bugs.",
   "files": [
     "Vinh Email.deps.json",
     "Vinh Email.runtimeconfig.json",
